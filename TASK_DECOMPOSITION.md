@@ -1,6 +1,6 @@
 # TASK DECOMPOSITION - HOMEWORK 3 (`hw-3`)
 
-- [ ] **Task 1: Project Scaffold with `react-router-dom` (`client/package.json`, `client/vite.config.js`, `client/index.html`, `client/src/main.jsx`)**
+- [x] **Task 1: Project Scaffold with `react-router-dom` (`client/package.json`, `client/vite.config.js`, `client/index.html`, `client/src/main.jsx`)**
 - [ ] **Task 2: Responsive Gallery Grid & Native `<dialog>` Backdrop CSS (`client/src/index.css`)**
 - [ ] **Task 3: Curated Photo Gallery Dataset (`client/src/data/photos.js`)**
 - [ ] **Task 4: Accessible `PhotoCard` Component (`client/src/components/PhotoCard.jsx`)**
