@@ -5,4 +5,4 @@
 - [x] **Task 3: Curated Photo Gallery Dataset (`client/src/data/photos.js`)**
 - [x] **Task 4: Accessible `PhotoCard` Component (`client/src/components/PhotoCard.jsx`)**
 - [x] **Task 5: `PhotoGalleryLayout.jsx` with `useSearchParams` & `<dialog>` (`client/src/components/PhotoGalleryLayout.jsx`)**
-- [ ] **Task 6: Router Assembly in `App.jsx` (`client/src/App.jsx`)**
+- [x] **Task 6: Router Assembly in `App.jsx` (`client/src/App.jsx`)**
